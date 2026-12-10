@@ -4,7 +4,7 @@ require (
 	github.com/Masterminds/semver v1.5.0
 	github.com/antlr/antlr4 v0.0.0-20200701161529-3d9351f61e0f
 	github.com/blevesearch/segment v0.9.0
-	github.com/buger/jsonparser v1.0.0
+	github.com/buger/jsonparser v1.1.2
 	github.com/go-mail/mail v2.3.1+incompatible
 	github.com/go-playground/universal-translator v0.17.0 // indirect
 	github.com/leodido/go-urn v1.2.0 // indirect
